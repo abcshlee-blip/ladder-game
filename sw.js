@@ -1,6 +1,6 @@
 /* 사다리타기 · by 이성현 — PWA 서비스 워커
    네트워크 우선 + 오프라인 캐시 폴백 */
-const CACHE = 'ladder-pwa-v1';
+const CACHE = 'ladder-pwa-v2';
 const ASSETS = [
   './',
   './index.html',
